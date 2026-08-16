@@ -1,14 +1,63 @@
-# Python-generated files
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
 __pycache__/
-*.py[oc]
+*.py[cod]
+*$py.class
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / packaging
 build/
 dist/
-wheels/
-*.egg-info
+*.egg-info/
 
-# Virtual environments
-.venv
+# Logs
+*.log
 
-.env
-.venv/
-__pycache__/
+# Jupyter
+.ipynb_checkpoints/
+
+# UV
+# Keep uv.lock tracked for reproducible dependencies
+# uv.lock
+
+# Pyright / mypy
+.mypy_cache/
+.pyright/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+
+src/
+.env.example
+.gitignore
+.python-version
+pyproject.toml
+README.md
+requirements.txt
+test.py
+uv.lock
